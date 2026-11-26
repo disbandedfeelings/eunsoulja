@@ -14,9 +14,16 @@
   <img src="https://img.shields.io/badge/OWASP-Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord%20Bot-Developer-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI-Specialist-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+</p>
+
 ![About](https://img.shields.io/badge/ABOUT-1f2937?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)
 
 I believe the best way to defend a system is to understand how it can be attacked. I practice **ethical, authorized, and legal** security only.
+
+I'm also a **Discord bot developer** and **UI specialist**.
 
 ![Toolbox](https://img.shields.io/badge/TOOLBOX-1f2937?style=for-the-badge&logo=hammer&logoColor=white)
 
@@ -70,6 +77,11 @@ I believe the best way to defend a system is to understand how it can be attacke
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C1E?style=flat-square)
+
+**Bots and UI**  
+![Discord Bots](https://img.shields.io/badge/Discord%20Bots-5865F2?style=flat-square&logo=discord&logoColor=white)
+![Discord API](https://img.shields.io/badge/Discord%20API-5865F2?style=flat-square&logo=discord&logoColor=white)
+![UI Design](https://img.shields.io/badge/UI%20Design-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ![Ethics](https://img.shields.io/badge/ETHICS-1f2937?style=for-the-badge&logo=scales&logoColor=white)
 
