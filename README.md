@@ -21,8 +21,6 @@
 
 ![About](https://img.shields.io/badge/ABOUT-1f2937?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)
 
-larper lang ako 
-
 I'm also a **Discord bot developer** and **UI specialist**.
 
 ![Toolbox](https://img.shields.io/badge/TOOLBOX-1f2937?style=for-the-badge&logo=hammer&logoColor=white)
@@ -85,4 +83,3 @@ I'm also a **Discord bot developer** and **UI specialist**.
 
 ![Ethics](https://img.shields.io/badge/ETHICS-1f2937?style=for-the-badge&logo=scales&logoColor=white)
 
-i miss you
